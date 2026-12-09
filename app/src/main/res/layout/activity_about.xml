@@ -99,7 +99,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
                     android:lineSpacingExtra="4dp"
-                    android:text="1. On the main page, choose the month.\n2. Enter the electricity units used in kWh (1 to 1000).\n3. Move the slider to choose the rebate percentage (0% to 5%).\n4. Tap Calculate to see the total charges and the final cost after rebate.\n5. Tap Save to store the result in the phone's database.\n6. Tap View History to see the saved months and final costs.\n7. Tap any record to see its full details, edit it (Update) or remove it (Delete).\n\nNotes: units must be between 1 and 1000. Tariff: first 200 kWh RM21.80, next 100 kWh RM33.40, next 300 kWh RM51.6, above 600 kWh RM54.60."
+                    android:text="1. On the main page, choose the month.\n2. Enter the electricity units used in kWh (1 to 1000).\n3. Move the slider to choose the rebate percentage (0% to 5%).\n4. Tap Calculate to see the total charges and the final cost after rebate.\n5. Tap Save to store the result in the phone's database.\n6. Tap View History to see the saved months and final costs.\n7. Tap any record to see its full details, edit it (Update) or remove it (Delete).\n\nNotes: units must be between 1 and 1000. Tariff: first 200 kWh 0.218, next 100 kWh 0.334, next 300 kWh 0.516, above 600 kWh 0.546."
                     android:textColor="@color/black" />
             </LinearLayout>
         </LinearLayout>
